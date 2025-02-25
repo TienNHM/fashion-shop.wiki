@@ -1,4 +1,4 @@
-# Fashion Shop | Hướng dẫn cài đặt
+# Clone
 
 ## Init
 
