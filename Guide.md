@@ -1,5 +1,3 @@
-# Clone
-
 ## Init
 
 1. Clone PrimeNG Sakai:
