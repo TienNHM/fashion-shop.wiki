@@ -23,4 +23,4 @@ npm install
 ## Routing
 
 1. Cập nhật routing:
-> Theo commit [này](https://github.com/TienNHM/fashion-shop/commit/b2c68b4fc4d03123e69115b7d7ee140a0b9c13f6).
+> Theo commit [này](https://github.com/TienNHM/fashion-shop/commit/8bfb0f741266d522216e2a9a38866a59e6dfaf5f).
