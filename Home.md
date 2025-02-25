@@ -1,1 +1,21 @@
-Welcome to the fashion-shop wiki!
+## Init
+
+1. Clone PrimeNG Sakai:
+```bash
+git clone https://github.com/primefaces/sakai-ng.git
+```
+
+2. Cài đặt thư viện
+- Cập nhật thông tin trong file `package.json`:
+```json
+{
+    "name": "fashion-shop",
+    "version": "0.0.0",
+    ...
+}
+```
+
+- Cài đặt thư viện:
+```bash
+npm install
+```
